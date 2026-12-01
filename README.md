@@ -318,6 +318,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/gauthamkv07/Data-structures/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 | [0907-koko-eating-bananas](https://github.com/gauthamkv07/Data-structures/tree/master/0907-koko-eating-bananas) |
 | [1046-max-consecutive-ones-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1046-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1201-ugly-number-iii) |
 | [1766-minimum-number-of-removals-to-make-mountain-array](https://github.com/gauthamkv07/Data-structures/tree/master/1766-minimum-number-of-removals-to-make-mountain-array) |
 | [2006-find-the-student-that-will-replace-the-chalk](https://github.com/gauthamkv07/Data-structures/tree/master/2006-find-the-student-that-will-replace-the-chalk) |
 | [3362-find-the-median-of-the-uniqueness-array](https://github.com/gauthamkv07/Data-structures/tree/master/3362-find-the-median-of-the-uniqueness-array) |
@@ -398,6 +399,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0592-fraction-addition-and-subtraction](https://github.com/gauthamkv07/Data-structures/tree/master/0592-fraction-addition-and-subtraction) |
 | [0650-2-keys-keyboard](https://github.com/gauthamkv07/Data-structures/tree/master/0650-2-keys-keyboard) |
 | [0670-maximum-swap](https://github.com/gauthamkv07/Data-structures/tree/master/0670-maximum-swap) |
+| [1201-ugly-number-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1201-ugly-number-iii) |
 | [1240-stone-game-ii](https://github.com/gauthamkv07/Data-structures/tree/master/1240-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/gauthamkv07/Data-structures/tree/master/1352-product-of-the-last-k-numbers) |
 | [1642-water-bottles](https://github.com/gauthamkv07/Data-structures/tree/master/1642-water-bottles) |
@@ -669,6 +671,7 @@ All solution explanation links are in the corresponding questions readme file. T
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1201-ugly-number-iii) |
 | [2903-insert-greatest-common-divisors-in-linked-list](https://github.com/gauthamkv07/Data-structures/tree/master/2903-insert-greatest-common-divisors-in-linked-list) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/gauthamkv07/Data-structures/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Trie
@@ -748,4 +751,24 @@ All solution explanation links are in the corresponding questions readme file. T
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/gauthamkv07/Data-structures/tree/master/3934-smallest-unique-subarray) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->

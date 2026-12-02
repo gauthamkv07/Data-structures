@@ -218,6 +218,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1002-maximum-width-ramp](https://github.com/gauthamkv07/Data-structures/tree/master/1002-maximum-width-ramp) |
 | [1046-max-consecutive-ones-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1046-max-consecutive-ones-iii) |
 | [1147-flip-columns-for-maximum-number-of-equal-rows](https://github.com/gauthamkv07/Data-structures/tree/master/1147-flip-columns-for-maximum-number-of-equal-rows) |
+| [1202-smallest-string-with-swaps](https://github.com/gauthamkv07/Data-structures/tree/master/1202-smallest-string-with-swaps) |
 | [1207-delete-nodes-and-return-forest](https://github.com/gauthamkv07/Data-structures/tree/master/1207-delete-nodes-and-return-forest) |
 | [1240-stone-game-ii](https://github.com/gauthamkv07/Data-structures/tree/master/1240-stone-game-ii) |
 | [1293-three-consecutive-odds](https://github.com/gauthamkv07/Data-structures/tree/master/1293-three-consecutive-odds) |
@@ -281,6 +282,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0778-reorganize-string](https://github.com/gauthamkv07/Data-structures/tree/master/0778-reorganize-string) |
 | [0920-uncommon-words-from-two-sentences](https://github.com/gauthamkv07/Data-structures/tree/master/0920-uncommon-words-from-two-sentences) |
 | [1147-flip-columns-for-maximum-number-of-equal-rows](https://github.com/gauthamkv07/Data-structures/tree/master/1147-flip-columns-for-maximum-number-of-equal-rows) |
+| [1202-smallest-string-with-swaps](https://github.com/gauthamkv07/Data-structures/tree/master/1202-smallest-string-with-swaps) |
 | [1207-delete-nodes-and-return-forest](https://github.com/gauthamkv07/Data-structures/tree/master/1207-delete-nodes-and-return-forest) |
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/gauthamkv07/Data-structures/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1556-make-two-arrays-equal-by-reversing-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/1556-make-two-arrays-equal-by-reversing-subarrays) |
@@ -339,6 +341,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0726-number-of-atoms](https://github.com/gauthamkv07/Data-structures/tree/master/0726-number-of-atoms) |
 | [0778-reorganize-string](https://github.com/gauthamkv07/Data-structures/tree/master/0778-reorganize-string) |
 | [0948-sort-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/0948-sort-an-array) |
+| [1202-smallest-string-with-swaps](https://github.com/gauthamkv07/Data-structures/tree/master/1202-smallest-string-with-swaps) |
 | [1333-sort-the-jumbled-numbers](https://github.com/gauthamkv07/Data-structures/tree/master/1333-sort-the-jumbled-numbers) |
 | [1556-make-two-arrays-equal-by-reversing-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/1556-make-two-arrays-equal-by-reversing-subarrays) |
 | [1616-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/gauthamkv07/Data-structures/tree/master/1616-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
@@ -442,6 +445,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0778-reorganize-string](https://github.com/gauthamkv07/Data-structures/tree/master/0778-reorganize-string) |
 | [0920-uncommon-words-from-two-sentences](https://github.com/gauthamkv07/Data-structures/tree/master/0920-uncommon-words-from-two-sentences) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/gauthamkv07/Data-structures/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+| [1202-smallest-string-with-swaps](https://github.com/gauthamkv07/Data-structures/tree/master/1202-smallest-string-with-swaps) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/gauthamkv07/Data-structures/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1302-delete-characters-to-make-fancy-string](https://github.com/gauthamkv07/Data-structures/tree/master/1302-delete-characters-to-make-fancy-string) |
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/gauthamkv07/Data-structures/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
@@ -506,6 +510,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0210-course-schedule-ii](https://github.com/gauthamkv07/Data-structures/tree/master/0210-course-schedule-ii) |
 | [0721-accounts-merge](https://github.com/gauthamkv07/Data-structures/tree/master/0721-accounts-merge) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/gauthamkv07/Data-structures/tree/master/0776-n-ary-tree-postorder-traversal) |
+| [1202-smallest-string-with-swaps](https://github.com/gauthamkv07/Data-structures/tree/master/1202-smallest-string-with-swaps) |
 | [1207-delete-nodes-and-return-forest](https://github.com/gauthamkv07/Data-structures/tree/master/1207-delete-nodes-and-return-forest) |
 | [1484-linked-list-in-binary-tree](https://github.com/gauthamkv07/Data-structures/tree/master/1484-linked-list-in-binary-tree) |
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/gauthamkv07/Data-structures/tree/master/1653-number-of-good-leaf-nodes-pairs) |
@@ -599,6 +604,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | ------- |
 | [0210-course-schedule-ii](https://github.com/gauthamkv07/Data-structures/tree/master/0210-course-schedule-ii) |
 | [0721-accounts-merge](https://github.com/gauthamkv07/Data-structures/tree/master/0721-accounts-merge) |
+| [1202-smallest-string-with-swaps](https://github.com/gauthamkv07/Data-structures/tree/master/1202-smallest-string-with-swaps) |
 | [1484-linked-list-in-binary-tree](https://github.com/gauthamkv07/Data-structures/tree/master/1484-linked-list-in-binary-tree) |
 | [2035-count-sub-islands](https://github.com/gauthamkv07/Data-structures/tree/master/2035-count-sub-islands) |
 | [2171-second-minimum-time-to-reach-destination](https://github.com/gauthamkv07/Data-structures/tree/master/2171-second-minimum-time-to-reach-destination) |
@@ -735,6 +741,7 @@ All solution explanation links are in the corresponding questions readme file. T
 |  |
 | ------- |
 | [0721-accounts-merge](https://github.com/gauthamkv07/Data-structures/tree/master/0721-accounts-merge) |
+| [1202-smallest-string-with-swaps](https://github.com/gauthamkv07/Data-structures/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
 | ------- |

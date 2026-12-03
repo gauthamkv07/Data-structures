@@ -511,6 +511,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0721-accounts-merge](https://github.com/gauthamkv07/Data-structures/tree/master/0721-accounts-merge) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/gauthamkv07/Data-structures/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/gauthamkv07/Data-structures/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gauthamkv07/Data-structures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1207-delete-nodes-and-return-forest](https://github.com/gauthamkv07/Data-structures/tree/master/1207-delete-nodes-and-return-forest) |
 | [1484-linked-list-in-binary-tree](https://github.com/gauthamkv07/Data-structures/tree/master/1484-linked-list-in-binary-tree) |
 | [1653-number-of-good-leaf-nodes-pairs](https://github.com/gauthamkv07/Data-structures/tree/master/1653-number-of-good-leaf-nodes-pairs) |
@@ -535,6 +536,7 @@ All solution explanation links are in the corresponding questions readme file. T
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/gauthamkv07/Data-structures/tree/master/0210-course-schedule-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gauthamkv07/Data-structures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/gauthamkv07/Data-structures/tree/master/2246-longest-path-with-different-adjacent-characters) |
 | [2472-build-a-matrix-with-conditions](https://github.com/gauthamkv07/Data-structures/tree/master/2472-build-a-matrix-with-conditions) |
 ## Divide and Conquer
@@ -605,6 +607,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0210-course-schedule-ii](https://github.com/gauthamkv07/Data-structures/tree/master/0210-course-schedule-ii) |
 | [0721-accounts-merge](https://github.com/gauthamkv07/Data-structures/tree/master/0721-accounts-merge) |
 | [1202-smallest-string-with-swaps](https://github.com/gauthamkv07/Data-structures/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gauthamkv07/Data-structures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1484-linked-list-in-binary-tree](https://github.com/gauthamkv07/Data-structures/tree/master/1484-linked-list-in-binary-tree) |
 | [2035-count-sub-islands](https://github.com/gauthamkv07/Data-structures/tree/master/2035-count-sub-islands) |
 | [2171-second-minimum-time-to-reach-destination](https://github.com/gauthamkv07/Data-structures/tree/master/2171-second-minimum-time-to-reach-destination) |
@@ -745,6 +748,7 @@ All solution explanation links are in the corresponding questions readme file. T
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gauthamkv07/Data-structures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/gauthamkv07/Data-structures/tree/master/2246-longest-path-with-different-adjacent-characters) |
 ## Quickselect
 |  |
@@ -778,4 +782,8 @@ All solution explanation links are in the corresponding questions readme file. T
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/gauthamkv07/Data-structures/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gauthamkv07/Data-structures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->

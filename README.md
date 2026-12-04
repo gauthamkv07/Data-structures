@@ -306,6 +306,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0719-find-k-th-smallest-pair-distance](https://github.com/gauthamkv07/Data-structures/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1972-rotating-the-box](https://github.com/gauthamkv07/Data-structures/tree/master/1972-rotating-the-box) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/gauthamkv07/Data-structures/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [3884-first-matching-character-from-both-ends](https://github.com/gauthamkv07/Data-structures/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -466,6 +467,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [3235-minimum-cost-to-convert-string-i](https://github.com/gauthamkv07/Data-structures/tree/master/3235-minimum-cost-to-convert-string-i) |
 | [3276-minimum-number-of-pushes-to-type-word-ii](https://github.com/gauthamkv07/Data-structures/tree/master/3276-minimum-number-of-pushes-to-type-word-ii) |
 | [3329-find-the-length-of-the-longest-common-prefix](https://github.com/gauthamkv07/Data-structures/tree/master/3329-find-the-length-of-the-longest-common-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/gauthamkv07/Data-structures/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |

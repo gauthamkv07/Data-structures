@@ -7,16 +7,24 @@ class Solution {
         route = new ArrayList<>();
 
         for(List<String> ticket: tickets) map.computeIfAbsent(ticket.get(0), k -> new PriorityQueue<>()).add(ticket.get(1));
-        visit("JFK");
+        
+        Stack<String> stack = new Stack<>();
+        stack.push("JFK");
+
+        while(!stack.isEmpty()) {
+            String airport = stack.peek();
+            PriorityQueue<String> queue = map.get(airport);
+
+            if(queue == null || queue.isEmpty()) {
+                route.add(stack.pop());
+                continue;
+            }
+
+            airport = queue.poll();
+            stack.push(airport);
+        }
+
         Collections.reverse(route);
         return route;
-    }
-
-    private void visit(String airport) {
-        PriorityQueue<String> queue = map.get(airport);
-
-        while(queue != null && !queue.isEmpty()) visit(queue.poll());
-
-        route.add(airport);
     }
 }

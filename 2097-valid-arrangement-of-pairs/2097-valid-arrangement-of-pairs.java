@@ -1,10 +1,10 @@
 class Solution {
-    Map<Integer, Deque<Integer>> map;
-    List<Integer> path;
+    
+    
 
     public int[][] validArrangement(int[][] pairs) {
-        map = new HashMap<>();
-        path = new ArrayList<>();
+        Map<Integer, Deque<Integer>> map = new HashMap<>();
+        List<Integer> path = new ArrayList<>();
         Map<Integer, Integer> inDegree = new HashMap<>();
         Map<Integer, Integer> outDegree = new HashMap<>();
 
@@ -31,7 +31,22 @@ class Solution {
         }
 
         if(startNode == -1) startNode = pairs[0][0];
-        postOrderDFS(startNode);
+        
+        Stack<Integer> stack = new Stack<>();
+        stack.push(startNode);
+
+        while(!stack.isEmpty()) {
+            int node = stack.peek();
+            Deque<Integer> queue = map.get(node);
+
+            if(queue == null || queue.isEmpty()) {
+                path.add(stack.pop());
+                continue;
+            }
+
+            int nextNode = queue.poll();
+            stack.push(nextNode);
+        }
 
         Collections.reverse(path);
 
@@ -41,16 +56,5 @@ class Solution {
             res[i-1] = new int[]{path.get(i-1), path.get(i)};
 
         return res;
-    }
-
-    private void postOrderDFS(int node) {
-        Deque<Integer> queue = map.get(node);
-
-        while(queue != null && !queue.isEmpty()) {
-            int newNode = queue.poll();
-            postOrderDFS(newNode);
-        }
-
-        path.add(node);
     }
 }

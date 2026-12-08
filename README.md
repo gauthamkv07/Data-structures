@@ -247,6 +247,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2163-kth-distinct-string-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/gauthamkv07/Data-structures/tree/master/2246-longest-path-with-different-adjacent-characters) |
 | [2255-minimum-swaps-to-group-all-1s-together-ii](https://github.com/gauthamkv07/Data-structures/tree/master/2255-minimum-swaps-to-group-all-1s-together-ii) |
+| [2256-minimum-average-difference](https://github.com/gauthamkv07/Data-structures/tree/master/2256-minimum-average-difference) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/gauthamkv07/Data-structures/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/gauthamkv07/Data-structures/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2472-build-a-matrix-with-conditions](https://github.com/gauthamkv07/Data-structures/tree/master/2472-build-a-matrix-with-conditions) |
@@ -676,6 +677,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1435-xor-queries-of-a-subarray](https://github.com/gauthamkv07/Data-structures/tree/master/1435-xor-queries-of-a-subarray) |
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/gauthamkv07/Data-structures/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [2006-find-the-student-that-will-replace-the-chalk](https://github.com/gauthamkv07/Data-structures/tree/master/2006-find-the-student-that-will-replace-the-chalk) |
+| [2256-minimum-average-difference](https://github.com/gauthamkv07/Data-structures/tree/master/2256-minimum-average-difference) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/gauthamkv07/Data-structures/tree/master/3699-number-of-zigzag-arrays-i) |
 ## Game Theory
 |  |

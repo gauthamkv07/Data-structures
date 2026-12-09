@@ -248,6 +248,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/gauthamkv07/Data-structures/tree/master/2246-longest-path-with-different-adjacent-characters) |
 | [2255-minimum-swaps-to-group-all-1s-together-ii](https://github.com/gauthamkv07/Data-structures/tree/master/2255-minimum-swaps-to-group-all-1s-together-ii) |
 | [2256-minimum-average-difference](https://github.com/gauthamkv07/Data-structures/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/2301-match-substring-after-replacement) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/gauthamkv07/Data-structures/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/gauthamkv07/Data-structures/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2472-build-a-matrix-with-conditions](https://github.com/gauthamkv07/Data-structures/tree/master/2472-build-a-matrix-with-conditions) |
@@ -291,6 +292,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1556-make-two-arrays-equal-by-reversing-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/1556-make-two-arrays-equal-by-reversing-subarrays) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/gauthamkv07/Data-structures/tree/master/1741-sort-array-by-increasing-frequency) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2163-kth-distinct-string-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/2301-match-substring-after-replacement) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/gauthamkv07/Data-structures/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2502-sort-the-people](https://github.com/gauthamkv07/Data-structures/tree/master/2502-sort-the-people) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/gauthamkv07/Data-structures/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -465,6 +467,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2163-kth-distinct-string-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/gauthamkv07/Data-structures/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/gauthamkv07/Data-structures/tree/master/2246-longest-path-with-different-adjacent-characters) |
+| [2301-match-substring-after-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/2301-match-substring-after-replacement) |
 | [2494-sum-of-prefix-scores-of-strings](https://github.com/gauthamkv07/Data-structures/tree/master/2494-sum-of-prefix-scores-of-strings) |
 | [2502-sort-the-people](https://github.com/gauthamkv07/Data-structures/tree/master/2502-sort-the-people) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/gauthamkv07/Data-structures/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
@@ -726,6 +729,7 @@ All solution explanation links are in the corresponding questions readme file. T
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/gauthamkv07/Data-structures/tree/master/0214-shortest-palindrome) |
+| [2301-match-substring-after-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
 |  |
 | ------- |

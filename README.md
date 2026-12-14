@@ -242,6 +242,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2006-find-the-student-that-will-replace-the-chalk](https://github.com/gauthamkv07/Data-structures/tree/master/2006-find-the-student-that-will-replace-the-chalk) |
 | [2035-count-sub-islands](https://github.com/gauthamkv07/Data-structures/tree/master/2035-count-sub-islands) |
 | [2067-maximum-number-of-points-with-cost](https://github.com/gauthamkv07/Data-structures/tree/master/2067-maximum-number-of-points-with-cost) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/gauthamkv07/Data-structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/gauthamkv07/Data-structures/tree/master/2097-valid-arrangement-of-pairs) |
 | [2132-convert-1d-array-into-2d-array](https://github.com/gauthamkv07/Data-structures/tree/master/2132-convert-1d-array-into-2d-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2163-kth-distinct-string-in-an-array) |
@@ -550,6 +551,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1711-find-valid-matrix-given-row-and-column-sums](https://github.com/gauthamkv07/Data-structures/tree/master/1711-find-valid-matrix-given-row-and-column-sums) |
 | [1972-rotating-the-box](https://github.com/gauthamkv07/Data-structures/tree/master/1972-rotating-the-box) |
 | [2035-count-sub-islands](https://github.com/gauthamkv07/Data-structures/tree/master/2035-count-sub-islands) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/gauthamkv07/Data-structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2132-convert-1d-array-into-2d-array](https://github.com/gauthamkv07/Data-structures/tree/master/2132-convert-1d-array-into-2d-array) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/gauthamkv07/Data-structures/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2472-build-a-matrix-with-conditions](https://github.com/gauthamkv07/Data-structures/tree/master/2472-build-a-matrix-with-conditions) |
@@ -616,6 +618,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1766-minimum-number-of-removals-to-make-mountain-array](https://github.com/gauthamkv07/Data-structures/tree/master/1766-minimum-number-of-removals-to-make-mountain-array) |
 | [2067-maximum-number-of-points-with-cost](https://github.com/gauthamkv07/Data-structures/tree/master/2067-maximum-number-of-points-with-cost) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauthamkv07/Data-structures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/gauthamkv07/Data-structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2794-maximum-number-of-moves-in-a-grid](https://github.com/gauthamkv07/Data-structures/tree/master/2794-maximum-number-of-moves-in-a-grid) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/gauthamkv07/Data-structures/tree/master/3699-number-of-zigzag-arrays-i) |
 ## Shortest Path

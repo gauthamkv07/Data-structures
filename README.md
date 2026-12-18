@@ -267,6 +267,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [3329-find-the-length-of-the-longest-common-prefix](https://github.com/gauthamkv07/Data-structures/tree/master/3329-find-the-length-of-the-longest-common-prefix) |
 | [3362-find-the-median-of-the-uniqueness-array](https://github.com/gauthamkv07/Data-structures/tree/master/3362-find-the-median-of-the-uniqueness-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/gauthamkv07/Data-structures/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/gauthamkv07/Data-structures/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gauthamkv07/Data-structures/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -621,6 +622,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauthamkv07/Data-structures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gauthamkv07/Data-structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2794-maximum-number-of-moves-in-a-grid](https://github.com/gauthamkv07/Data-structures/tree/master/2794-maximum-number-of-moves-in-a-grid) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/gauthamkv07/Data-structures/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gauthamkv07/Data-structures/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Shortest Path
@@ -694,6 +696,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/gauthamkv07/Data-structures/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [2006-find-the-student-that-will-replace-the-chalk](https://github.com/gauthamkv07/Data-structures/tree/master/2006-find-the-student-that-will-replace-the-chalk) |
 | [2256-minimum-average-difference](https://github.com/gauthamkv07/Data-structures/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/gauthamkv07/Data-structures/tree/master/3699-number-of-zigzag-arrays-i) |
 ## Game Theory
 |  |
@@ -834,4 +837,8 @@ All solution explanation links are in the corresponding questions readme file. T
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/gauthamkv07/Data-structures/tree/master/0332-reconstruct-itinerary) |
 | [2097-valid-arrangement-of-pairs](https://github.com/gauthamkv07/Data-structures/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->

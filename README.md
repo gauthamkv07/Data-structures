@@ -258,6 +258,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2502-sort-the-people](https://github.com/gauthamkv07/Data-structures/tree/master/2502-sort-the-people) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/gauthamkv07/Data-structures/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/gauthamkv07/Data-structures/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/gauthamkv07/Data-structures/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2616-maximal-score-after-applying-k-operations](https://github.com/gauthamkv07/Data-structures/tree/master/2616-maximal-score-after-applying-k-operations) |
 | [2727-number-of-senior-citizens](https://github.com/gauthamkv07/Data-structures/tree/master/2727-number-of-senior-citizens) |
@@ -301,6 +302,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2301-match-substring-after-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/2301-match-substring-after-replacement) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/gauthamkv07/Data-structures/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2502-sort-the-people](https://github.com/gauthamkv07/Data-structures/tree/master/2502-sort-the-people) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/gauthamkv07/Data-structures/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2599-take-k-of-each-character-from-left-and-right](https://github.com/gauthamkv07/Data-structures/tree/master/2599-take-k-of-each-character-from-left-and-right) |
 | [3276-minimum-number-of-pushes-to-type-word-ii](https://github.com/gauthamkv07/Data-structures/tree/master/3276-minimum-number-of-pushes-to-type-word-ii) |
@@ -604,6 +606,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [0948-sort-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/0948-sort-an-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2494-sum-of-prefix-scores-of-strings](https://github.com/gauthamkv07/Data-structures/tree/master/2494-sum-of-prefix-scores-of-strings) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2547-minimum-cost-to-split-an-array) |
 | [3276-minimum-number-of-pushes-to-type-word-ii](https://github.com/gauthamkv07/Data-structures/tree/master/3276-minimum-number-of-pushes-to-type-word-ii) |
 ## Dynamic Programming
 |  |
@@ -621,6 +624,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2067-maximum-number-of-points-with-cost](https://github.com/gauthamkv07/Data-structures/tree/master/2067-maximum-number-of-points-with-cost) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauthamkv07/Data-structures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gauthamkv07/Data-structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2547-minimum-cost-to-split-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2794-maximum-number-of-moves-in-a-grid](https://github.com/gauthamkv07/Data-structures/tree/master/2794-maximum-number-of-moves-in-a-grid) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/gauthamkv07/Data-structures/tree/master/3699-number-of-zigzag-arrays-i) |

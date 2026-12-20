@@ -245,6 +245,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2067-maximum-number-of-points-with-cost](https://github.com/gauthamkv07/Data-structures/tree/master/2067-maximum-number-of-points-with-cost) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gauthamkv07/Data-structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/gauthamkv07/Data-structures/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/gauthamkv07/Data-structures/tree/master/2104-sum-of-subarray-ranges) |
 | [2132-convert-1d-array-into-2d-array](https://github.com/gauthamkv07/Data-structures/tree/master/2132-convert-1d-array-into-2d-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/gauthamkv07/Data-structures/tree/master/2246-longest-path-with-different-adjacent-characters) |
@@ -508,6 +509,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1756-minimum-deletions-to-make-string-balanced](https://github.com/gauthamkv07/Data-structures/tree/master/1756-minimum-deletions-to-make-string-balanced) |
 | [1818-maximum-score-from-removing-substrings](https://github.com/gauthamkv07/Data-structures/tree/master/1818-maximum-score-from-removing-substrings) |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/gauthamkv07/Data-structures/tree/master/2095-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2104-sum-of-subarray-ranges](https://github.com/gauthamkv07/Data-structures/tree/master/2104-sum-of-subarray-ranges) |
 | [2846-robot-collisions](https://github.com/gauthamkv07/Data-structures/tree/master/2846-robot-collisions) |
 ## Tree
 |  |
@@ -777,6 +779,7 @@ All solution explanation links are in the corresponding questions readme file. T
 |  |
 | ------- |
 | [1002-maximum-width-ramp](https://github.com/gauthamkv07/Data-structures/tree/master/1002-maximum-width-ramp) |
+| [2104-sum-of-subarray-ranges](https://github.com/gauthamkv07/Data-structures/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Queue
 |  |
 | ------- |

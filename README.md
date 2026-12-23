@@ -300,6 +300,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1556-make-two-arrays-equal-by-reversing-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/1556-make-two-arrays-equal-by-reversing-subarrays) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/gauthamkv07/Data-structures/tree/master/1741-sort-array-by-increasing-frequency) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2163-kth-distinct-string-in-an-array) |
+| [2262-total-appeal-of-a-string](https://github.com/gauthamkv07/Data-structures/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/2301-match-substring-after-replacement) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/gauthamkv07/Data-structures/tree/master/2306-create-binary-tree-from-descriptions) |
@@ -487,6 +488,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2163-kth-distinct-string-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/gauthamkv07/Data-structures/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/gauthamkv07/Data-structures/tree/master/2246-longest-path-with-different-adjacent-characters) |
+| [2262-total-appeal-of-a-string](https://github.com/gauthamkv07/Data-structures/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/2301-match-substring-after-replacement) |
 | [2494-sum-of-prefix-scores-of-strings](https://github.com/gauthamkv07/Data-structures/tree/master/2494-sum-of-prefix-scores-of-strings) |
 | [2502-sort-the-people](https://github.com/gauthamkv07/Data-structures/tree/master/2502-sort-the-people) |
@@ -634,6 +636,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2067-maximum-number-of-points-with-cost](https://github.com/gauthamkv07/Data-structures/tree/master/2067-maximum-number-of-points-with-cost) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/gauthamkv07/Data-structures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/gauthamkv07/Data-structures/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/gauthamkv07/Data-structures/tree/master/2262-total-appeal-of-a-string) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2794-maximum-number-of-moves-in-a-grid](https://github.com/gauthamkv07/Data-structures/tree/master/2794-maximum-number-of-moves-in-a-grid) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |

@@ -274,6 +274,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/gauthamkv07/Data-structures/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gauthamkv07/Data-structures/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/gauthamkv07/Data-structures/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/gauthamkv07/Data-structures/tree/master/3934-smallest-unique-subarray) |
 ## Hash Table
 |  |
@@ -313,6 +314,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [3362-find-the-median-of-the-uniqueness-array](https://github.com/gauthamkv07/Data-structures/tree/master/3362-find-the-median-of-the-uniqueness-array) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/gauthamkv07/Data-structures/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gauthamkv07/Data-structures/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/gauthamkv07/Data-structures/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/gauthamkv07/Data-structures/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -371,6 +373,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [3276-minimum-number-of-pushes-to-type-word-ii](https://github.com/gauthamkv07/Data-structures/tree/master/3276-minimum-number-of-pushes-to-type-word-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gauthamkv07/Data-structures/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gauthamkv07/Data-structures/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/gauthamkv07/Data-structures/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -418,6 +421,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2645-pass-the-pillow](https://github.com/gauthamkv07/Data-structures/tree/master/2645-pass-the-pillow) |
 | [2846-robot-collisions](https://github.com/gauthamkv07/Data-structures/tree/master/2846-robot-collisions) |
 | [3360-stone-removal-game](https://github.com/gauthamkv07/Data-structures/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/gauthamkv07/Data-structures/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |

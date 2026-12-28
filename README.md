@@ -276,6 +276,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gauthamkv07/Data-structures/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/gauthamkv07/Data-structures/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/gauthamkv07/Data-structures/tree/master/3934-smallest-unique-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/gauthamkv07/Data-structures/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -722,6 +723,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [2256-minimum-average-difference](https://github.com/gauthamkv07/Data-structures/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/gauthamkv07/Data-structures/tree/master/3699-number-of-zigzag-arrays-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/gauthamkv07/Data-structures/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Game Theory
 |  |
 | ------- |

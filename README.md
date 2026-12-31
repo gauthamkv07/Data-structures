@@ -811,6 +811,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/gauthamkv07/Data-structures/tree/master/0332-reconstruct-itinerary) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/gauthamkv07/Data-structures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/gauthamkv07/Data-structures/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/gauthamkv07/Data-structures/tree/master/2097-valid-arrangement-of-pairs) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/gauthamkv07/Data-structures/tree/master/2246-longest-path-with-different-adjacent-characters) |
 ## Quickselect

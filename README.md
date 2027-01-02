@@ -301,6 +301,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/gauthamkv07/Data-structures/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1556-make-two-arrays-equal-by-reversing-subarrays](https://github.com/gauthamkv07/Data-structures/tree/master/1556-make-two-arrays-equal-by-reversing-subarrays) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/gauthamkv07/Data-structures/tree/master/1741-sort-array-by-increasing-frequency) |
+| [1796-second-largest-digit-in-a-string](https://github.com/gauthamkv07/Data-structures/tree/master/1796-second-largest-digit-in-a-string) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/gauthamkv07/Data-structures/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/gauthamkv07/Data-structures/tree/master/2295-replace-elements-in-an-array) |
@@ -487,6 +488,7 @@ All solution explanation links are in the corresponding questions readme file. T
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/gauthamkv07/Data-structures/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1720-crawler-log-folder](https://github.com/gauthamkv07/Data-structures/tree/master/1720-crawler-log-folder) |
 | [1756-minimum-deletions-to-make-string-balanced](https://github.com/gauthamkv07/Data-structures/tree/master/1756-minimum-deletions-to-make-string-balanced) |
+| [1796-second-largest-digit-in-a-string](https://github.com/gauthamkv07/Data-structures/tree/master/1796-second-largest-digit-in-a-string) |
 | [1818-maximum-score-from-removing-substrings](https://github.com/gauthamkv07/Data-structures/tree/master/1818-maximum-score-from-removing-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/gauthamkv07/Data-structures/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gauthamkv07/Data-structures/tree/master/1961-check-if-string-is-a-prefix-of-array) |
